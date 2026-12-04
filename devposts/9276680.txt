@@ -1,0 +1,58 @@
+Alpha Patch 5.0 has been released and is now available to test on the PTU environment! Patch should now show: VERSION 5.0.0-PTU.13329268
+- Audience: All Backers
+- Server Info: PTU Channel - US Only
+- Long Term Persistence: Enabled
+Testing/Feedback Focus
+50x Rep reward multiplier is currently active on PTU
+- Stability, Bugfixes, LTP between PTU releases
+- Nyx 1 & Genesis (Planet Tech V5)
+- Starchitect Points of Interest
+- Mission Boards and Local Missions
+- Intraplanetary Server Meshing
+- Time To Kill (TTK) Vehicle Balance
+- Missile Lock Interface Update
+- VOIP Reliability Improvements
+## Feature Updates
+Starchitect Locations
+Job board screens have had their glare reduced and their load distance extended, so boards are legible from further away rather than appearing as a flat image until you walk up to them. Mission giver dialogue routing has also been updated.
+- Lawful faction combatants are now guaranteed to carry a medpen
+- Potential Fix: A ladder in the storage building clipping into the wall, making it difficult to climb
+- Potential Fix: Inflated object container bounds on a logistics exterior caused by entities sitting in the wrong layer
+- Potential Fix: Glass with corrupted texture mapping
+Contracts
+- Potential Fix: Eckhart Kill HVT targets failing to spawn
+- Potential Fix: Global and Regional Interstellar Transport Guild contracts showing a placeholder faction name in the mobiGlas
+- Potential Fix: Placeholder text on Northrock sabotage fuel tanks appearing after a relog
+- Potential Fix: ASD Delving delivery text pointing somewhere other than the freight elevator
+Starmap
+Zooming around the Starmap should feel considerably more controlled. Scroll speed and the rate at which zooming slows have both been reduced, so you can settle on what you want to look at instead of shooting past it.
+Separately, a number of stars and planets had their size values corrected for Starmap data, several having been left at placeholder figures. That matters because the point at which the map switches from the system view to the local view is based on how large an object is, and those wrong values meant Nyx I switched away before you could zoom in far enough to read its surface. You can now scroll in and see planet-side locations clearly, with the ship view still available on an input.
+- Zoom speed and deceleration reduced for finer control
+- Corrected the sizes used to represent stars and planets on the Starmap across the Nyx, Pyro, and Stanton systems
+- Nyx I now holds the planet view long enough to make out individual locations before switching to the local map
+Genesis and Nyx I
+Distant vegetation now matches the per-instance health and color variation of the full detail models, so a forest no longer changes character as you approach it. Atmospheric falloff has been smoothed, and terrain parallax has had further work at distance.
+- Fog blur disabled, as it was breaking sunsets
+- Ground cover distant lookup tables applied to Nyx I tree species, with birch and poplar opacity corrected
+- Potential Fix: Snow albedo on biome accumulation
+- Potential Fix: Flickering distant vegetation level of detail, with instance culling made more stable
+## Bug Fixes & Technical
+- Potential Fix: Players losing access to their persistent hangar at their primary residence, with hangars unstowed on one shard now able to be stowed after a server change (STARC-178893)
+- Potential Fix: The Aegis Reclaimer cargo lift door not opening when exiting via the cargo elevator from inside
+- Potential Fix: Engine room airlock doors at Siege of Orison not reopening automatically after a party wipe (STARC-219029)
+- Potential Fix: The Jacopo Monocle equipping inside the character's head rather than over the eye, with the stretching fixed across glasses and goggles generally (STARC-103635)
+- Potential Fix: Quantum travel being aborted for everyone aboard when another player's client could not establish the travel timing
+- Potential Fix: Ships repeatedly dropping out of quantum travel, with further diagnostics added (STARC-223215)
+- Potential Fix: Kruger Stingray armor deflection being set up incorrectly and leaving it too weak
+- Potential Fix: Kruger L21 Wolf and L22 Alpha Wolf lights floating above the ship
+- Potential Fix: Quasi-Grazer eggs being impossible to pull free with a tractor beam
+- Potential Fix: The Drake Golem using a generic mining head rather than its own
+- Potential Fix: A Rayari backpack name not matching its description
+- Potential Fix: Rain audio continuing indefinitely after dying in rain and respawning somewhere dry (STARC-190608)
+Performance
+- Reduced physics lock contention from per-frame vehicle status queries
+- Memory use for ordered meshes reduced by about 20%
+- Planet texture baking reworked to use higher precision coordinates, addressing frame drops around asteroid fields during quantum travel (STARC-183616)
+Crash Fixes
+- Potential Fix: Server crash when removing an entity whose child was not also removing
+- Potential Fix: Additional memory budget for profiling data following yesterday's audio crash fix
