@@ -1,0 +1,86 @@
+Alpha Patch 5.0 has been released and is now available to test on the PTU environment! Patch should now show: VERSION 5.0.0-PTU.13320575
+- Audience: All Backers
+- Server Info: PTU Channel - US Only
+- Long Term Persistence: Enabled
+Testing/Feedback Focus
+50x Rep reward multiplier is currently active on PTU
+- Stability, Bugfixes, LTP between PTU releases
+- Nyx 1 & Genesis (Planet Tech V5)
+- Starchitect Points of Interest
+- Mission Boards and Local Missions
+- Intraplanetary Server Meshing
+- Time To Kill (TTK) Vehicle Balance
+- Missile Lock Interface Update
+- VOIP Reliability Improvements
+## Feature Updates
+Starchitect Locations
+A broad art and lighting pass this cycle. Ladder lighting and decals have been reworked across every tile type, railings and walkways have had their decals corrected, and building exteriors and architecture have had tint passes for each faction so locations read as belonging to whoever holds them. Interior lighting has had optimization work on shadow casting distances and light ranges.
+Windowed doors now have glass that animates with the door, and ground mining has been retuned after rocks were shattering almost instantly.
+- Loot increased across habitation and storage interiors
+- More mineable deposits per site
+- Minimap markup added to the interior sections of the freight elevator, with door light fade ranges increased for visibility
+- Potential Fix: Floating light fixtures on the 100m size landing pad
+- Potential Fix: Ground mining energy filling too fast, causing rocks to shatter almost immediately
+- Potential Fix: Players becoming stuck between tanks and railings, and able to vault onto proxies at cave entrances
+- Potential Fix: Floating rocks in cave dressing, and gaps allowing players to walk through cave walls and fall
+- Potential Fix: Clipping cover barriers, missing railing caps, holes in ceilings, floating assets and incorrect tints across storage, logistics, compound, maintenance and landing pad tiles
+- Potential Fix: Missing lighting fixtures in the 100m agriculture building, and light popping in the guild hall
+- Potential Fix: Missing or misaligned ledge grabs on the 100m landing pad, with some converted to vaulting
+Contracts
+- Notice board courier contracts now show their objectives on the board before you accept
+- Contract scope colors adjusted, with full scope support added to guild hall kiosks
+- Potential Fix: Courier Single to Multi contracts on the notice board failing to accept, loading and then becoming unavailable
+- Potential Fix: The Hostiles Remaining objective having no progress bar, so there was no indication how many enemies were left
+- Potential Fix: Kill Ship contracts now use combat ratings to restrict spawns to appropriate ships on easy and medium difficulty
+- Potential Fix: Delivery item port assignment for courier contract pickups and drop-offs, which has been reworked (STARC-224310)
+- Potential Fix: Looted components from Salvage Rights contracts being marked as stolen and rejected as contract orders
+- Potential Fix: NPC retaliation failing to spawn, with NPCs also falling through terrain when a location streamed in
+- Potential Fix: The Collector intro contract not appearing in the contract manager
+- Potential Fix: Friendly NPCs occasionally being marked for elimination near the end of Pyro Eliminate All contracts (STARC-198798)
+- Potential Fix: Repair contract wording not matching the location names
+- Potential Fix: An objective timer stretching off screen during Ambush contracts
+Genesis and Nyx I
+The biome tile swapping on Low and Medium settings has been addressed: tiles now stay visible until their replacement is fully baked, rather than swapping to an unrelated biome mid-bake. Grass has been brightened and its opacity tuned for consistency between near and far rendering, bark specular values corrected, and beach terrain normals fixed.
+Lightning now builds up correctly, so the ground and foliage illuminate ahead of a strike rather than the light appearing abruptly. Ship wakes have had noise added so they no longer look unnaturally uniform.
+- Visor frosting in cold conditions now takes longer to set in, with rain impact splats reintroduced
+- Rain refraction removed, as it stretched badly in third person, with distant rain sheets added
+- Gloss and specular values adjusted for consistency between full detail models and their distant imposters
+- Harvestable distribution tuned so more appear inside forests, and sunset berries spawn more often
+- Potential Fix: Biome tiles swapping over one another while moving across the surface (STARC-221101)
+- Potential Fix: Harvestables missing from the Nyx I starmap list
+- Potential Fix: Water interaction particles spawning above the surface and playing at up to eight times speed
+Audio
+- Potential Fix: Multiple weapon firing effects being noticeably louder than intended (STARC-224523)
+- Potential Fix: Time of day not being passed correctly to the audio system
+- Seagull sounds removed from the beach biome
+- Cave audio reimplemented, with a second pass on destructible element sounds and a new mission complete sound
+Eye Tracking
+- Tobii eye tracking updated to the latest API version
+## Bug Fixes & Technical
+- Potential Fix: Looted salvage being rejected by resource gathering contracts
+- Potential Fix: The SOL-III Aviator core not equipping to the Sol III Aviator flight suit (STARC-223668)
+- Potential Fix: Switched missile racks and module munitions being impossible to restock at Cry-Astro (STARC-200491)
+- Potential Fix: Accounts with large numbers of pledges loading in with their location inventory over capacity, which is now raised to 10,000 SCU
+- Potential Fix: Stor-All 1/8 SCU storage boxes not spawning after a vehicle was destroyed
+- Potential Fix: Frame drops and freezing when streaming in or out of asteroid fields during quantum travel (STARC-183616)
+- Potential Fix: The Klescher security office screen displaying an invalid 0000 code for the escape fan
+- Potential Fix: Ships penetrating the landing pad and teleporting when the pilot left the seat, and powered-off ships sliding across thin floor plates
+- Potential Fix: Electromagnetic signature not dropping to zero when a powerplant is destroyed
+- Potential Fix: Out of bounds areas in the Levski clinic and mid-deck viewing room, and overlapping floors at Teach's (STARC-188045)
+- Potential Fix: Passive radar picking up cargo sitting on ship grids and giving it an AR marker (STARC-223925)
+- Potential Fix: Armor worn by hostile AI having no description in the inventory screen
+- Potential Fix: Hair not switching to its hat version when wearing a hat
+- Potential Fix: Neck socks blocking equipment on respawn (STARC-182045)
+- Potential Fix: Shoes and gloves displaying incorrectly on clothing shop tables after the recent clothing system conversion
+- Potential Fix: Magazines showing an empty equip option in the interaction wheel, with carry now the primary action
+- Potential Fix: FPS loadout options appearing on the Arena Commander deploy screen during Free Flight, where they serve no purpose
+- Potential Fix: Death screen effects obscuring chat
+Crash Fixes
+- Potential Fix: Client crash when an audio node was freed while still in use
+- Potential Fix: Client crash from a texture view being bound after its streaming pool texture was destroyed
+- Potential Fix: Client crash from the streaming state pool exceeding its addressable range
+- Potential Fix: Client crash during quantum drive jerk calculation
+- Potential Fix: Client crash from a divide by zero in ground vehicle wheel vibration
+- Potential Fix: Server deadlock in pathfinding caused by a path length limit that never applied
+- Potential Fix: Server deadlock between the cargo scan and inventory systems
+- Potential Fix: Server crashes during skin attachment, gathering beam queries and component lookups

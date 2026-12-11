@@ -1,0 +1,42 @@
+Alpha Patch 5.0 has been released and is now available to test on the PTU environment! Patch should now show: VERSION 5.0.0-PTU.13340069
+- Audience: All Backers
+- Server Info: PTU Channel - US Only
+- Long Term Persistence: Enabled
+Testing/Feedback Focus
+50x Rep reward multiplier is currently active on PTU
+- Stability, Bugfixes, LTP between PTU releases
+- Genesis (Planet Tech V5)
+- Nyx 1
+- Starchitect Points of Interest
+- Mission Boards and Local Missions
+- Intraplanetary Server Meshing
+- Time To Kill (TTK) Vehicle Balance
+- Missile Lock Interface Update
+- VOIP Reliability Improvements
+## Feature Updates
+Starchitect Locations
+Loot distribution has had another pass, with small generic containers swapped out, commodities grouped together, and additional commodities placed in exterior storage areas. Security rooms in logistics buildings now use steal item slots in place of the personal and dead drop slots they previously carried. AI at cold weather locations now wear loadouts suited to the conditions rather than generic ones.
+- Potential Fix: Railings around the turret at large compounds, which have been replaced with a proper turret base, with ledge grabs and lighting adjusted to match
+- Potential Fix: Plasma grenades not showing their hazard area at Starchitect locations, with the strength removed from pistol hazard areas
+- Potential Fix: Sunlight popping in against the medbay window of the guild hall and not extending far enough into the room
+- Potential Fix: Lighting direction and submerged lights in the logistics interior
+Contracts
+- Added Additional contract blueprint rewards
+- Potential Fix: Friendly AI being able to spawn as a bounty hunting target, with crews now inheriting their location's faction
+Genesis and Nyx I
+Ground fog and rain volume lighting has been corrected in the atmosphere raymarch, so their own scattering now only affects sunlight rather than incorrectly scaling sky light as well. Volumetric cloud shadows are also more stable as the camera moves.
+- Potential Fix: Decals on terrain appearing black on older planets
+- Potential Fix: Red and green grass appearing incorrectly on Nyx I, caused by empty early growth stages
+Ship Traffic
+Background ship traffic at Area18 now has audio, played on whichever ships are nearest the camera. Spline smoothing has been improved, the speed cap removed, and traffic now travels back from off world as well as away.
+## Bug Fixes & Technical
+- Potential Fix: Snapping an item onto an already occupied area of the freight elevator grid causing it to disappear from view
+- Potential Fix: Players falling through the planet after riding a ship's lift to the ground and stepping off
+- Potential Fix: Empty, uneditable bomb racks appearing in the vehicle loadout manager on the C2 and M2 Starlifter variants
+- Potential Fix: Quantum travel being aborted for everyone aboard when a drive replica created mid-flight incorrectly read as out of fuel (STARC-223215)
+- Potential Fix: Tram arrival timers at Area18 appearing frozen when viewed from certain spots on the transit platforms (STARC-201888)
+- Potential Fix: Trying on a display item in a shop and returning it losing its interaction prompt, which could result in losing subscriber weapons
+- Potential Fix: Hat hair on one hairstyle becoming stuck in place at distance (STARC-225516)
+- Potential Fix: Shopkeeper clothing at Omega Pro in New Babbage
+- Potential Fix: The insurance terminal at Brentworth Care Center in New Babbage having no interaction prompt (STARC-203781)
+- Potential Fix: Meshes culling out while moving through the Caterpillar during Battaglia missions

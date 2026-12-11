@@ -1,0 +1,51 @@
+Alpha Patch 5.0 has been released and is now available to test on the PTU environment! Patch should now show: VERSION 5.0.0-PTU.13381898
+- Audience: All Backers
+- Server Info: PTU Channel - US Only
+- Long Term Persistence: Enabled
+Testing/Feedback Focus
+In tonight's build we have reputation multipliers set to 2x while claim timers are set to 4x faster.
+- Stability, Bugfixes, LTP between PTU releases
+- Genesis (Planet Tech V5)
+- Nyx 1
+- Starchitect Points of Interest
+- Mission Boards and Local Missions
+- Intraplanetary Server Meshing
+- Time To Kill (TTK) Vehicle Balance
+- Missile Lock Interface Update
+- VOIP Reliability Improvements
+## Feature Updates
+Starchitect Locations
+Tint and detail work continues across the tile sets, with landing pad lighting reworked for glow intensity, bulb size and light leaks, and interior lighting passes through the logistics and generic buildings.
+- Explosion range and damage rebalanced on munition caches, which previously had little damage falloff and would not destroy neighboring objects
+- Potential Fix: A guild hall chair causing the character to clip when standing up
+- Potential Fix: Missing collision on high tech pipe sets, and clipping cover assets on certain logistics exteriors
+- Potential Fix: Walkway modules dropping to low detail far too early, and a broken automatic level of detail model on the logistics wall kit
+- Potential Fix: Navigation mesh generation inside the command building
+- Potential Fix: Kitchen cabinet lighting and overly strong refraction on the cabinet glass
+- Potential Fix: A data error from a missing brand texture
+Contracts
+- Notice board capacity raised to 40 so campsite contracts appear consistently, where they were previously missing entirely
+- Blueprint rewards removed from two Eckhart contracts that were awarding blueprints players already own, and from Northrock career board contracts
+- Potential Fix: Covalex and Ling career board contracts paying faction reputation into the wrong scope, which made their tier gates impossible to unlock
+- Potential Fix: A Shubin resource gathering contract asking for Hadanite when the mobiGlas showed Dolivine
+- Potential Fix: Urgent Convoy Refuel contracts automatically failing on arrival once the same contract had been abandoned previously
+- Potential Fix: A Northrock sabotage contract requiring the wrong reputation rank
+- Potential Fix: Missing person contracts causing a disconnection, caused by a missing file inclusion
+AI
+- Distribution Center AI now carry two spare magazines in their core inventory rather than externally attached ones
+- Potential Fix: NPC hair clipping through helmets
+- Potential Fix: Some FPS AI enemies taking considerably more damage to kill than others of similar type
+- Potential Fix: Social AI shuddering, teleporting or dying to unknown collision when walking through the double doors by the reception desk at the Orison Green Circle habs
+## Bug Fixes and Technical
+Hangar portal work is continuing through the PTU build with tonight's release including updates to Nyx large front-loading hangars using the incorrect sized exits and multiple sizes of hightech hangars having hangar doors that didn't properly disable causing partial overlaps.
+- Potential Fix: ARGO MPUV modules losing their exterior collision once attached
+- Potential Fix: Quantum travel markers showing as obstructed and quantum travel being impossible from the Drake Command Module pilot seat (STARC-215823)
+- Potential Fix: The local inventory entry appearing blank in the shop destination dropdown (STARC-225936)
+- Potential Fix: Collision proxies blocking the door of the ARGO MPUV personnel module, with exterior lights repositioned and the passenger module now accepting tints
+- Potential Fix: The decal sheet displaying across the ARGO MPUV pilot's controls, and around the outside of the personnel module
+- Potential Fix: Some asteroid mining bases not fully streaming in on arrival (STARC-225082)
+- Potential Fix: Ecouter listed twice in the Omega Pro shopping kiosks at New Babbage (STARC-203835)
+- Potential Fix: Helmets being placed in the wrong position when using Try On Armor or Try On Suit at a mannequin
+Crash Fixes
+- Potential Fix: Crash from a light being inserted into its zone before construction completed
+- Potential Fix: Server crash from a missing starmap object
