@@ -1,0 +1,48 @@
+Alpha Patch 5.0 has been released and is now available to test on the PTU environment! Patch should now show: VERSION 5.0.0-PTU.13371922
+- Audience: All Backers
+- Server Info: PTU Channel - US Only
+- Long Term Persistence: Enabled
+Testing/Feedback Focus
+2x Rep reward multiplier is currently active on PTU
+- Stability, Bugfixes, LTP between PTU releases
+- Genesis (Planet Tech V5)
+- Nyx 1
+- Starchitect Points of Interest
+- Mission Boards and Local Missions
+- Intraplanetary Server Meshing
+- Time To Kill (TTK) Vehicle Balance
+- Missile Lock Interface Update
+- VOIP Reliability Improvements
+## Feature Updates
+Arena Commander
+The spawn screen has been reworked. Free Flight previously had no preset list at all, so players arrived wearing armor and carrying a weapon instead of a flight suit; it now uses the flight presets and defaults to Pilot.
+- Loadout selection is now kept across team changes and saved per game mode
+- Elimination and Kill Collector now offer Light, Medium and Heavy presets in place of a single unnamed one
+- Medium and Heavy presets in flight-only modes now actually apply their armor
+- Potential Fix: Ships being unable to allocate power to thrusters if the powerplant was swapped, leaving them unflyable (STARC-220131)
+- Potential Fix: A client stall when starting FPS game modes, caused by the announcer searching for missing audio tokens
+Starchitect Locations
+A broad tint and detail pass across the tile sets, covering ladders, item shelves, consoles, floor decals and brand logos that were rendering untinted. Continued interior lighting polish through the logistics and storage buildings.
+- Potential Fix: Building interiors at Starchitect locations having no active armistice zone, so you could be attacked inside them (STARC-224528)
+- Potential Fix: Fluff screens in habitation tiles displaying a checkered placeholder texture
+- Potential Fix: Floating lights on the storage exterior, clipping railings on the 40m storage tile, and visible level of detail popping on walkway modules
+Contracts
+- Shubin ship mining resource gathering contracts had their required quantities greatly reduced
+- Potential Fix: The starmap showing mission locations as obstructed when they were reachable (STARC-224299)
+- Potential Fix: Mined rocks not counting toward objective progress during Battaglia Story 1 (STARC-226439)
+- Potential Fix: Loot in the ASD Delving legendary container drawing from the wrong theme, with lootable container classes corrected generally
+Genesis and Nyx I
+Planet surface temperature now uses mean ground temperature on both client and server, derived from sea level temperature and terrain elevation. The client previously read the weather map, which applies its own day and night swing, so the swing was counted twice; the dedicated server had no weather map at all and used the planet maximum everywhere. Snow, rain and frost visuals continue to use the weather map.
+- Potential Fix: AI across Nyx I wearing unbreathable atmosphere masks indoors and in temperate locations, caused by the temperature problem above
+- Rock level of detail updated and mineables rebaked
+## Bug Fixes and Technical
+- Potential Fix: Impounded ships showing as destroyed or unknown and having to be claimed (STARC-62319)
+- Potential Fix: Carrying an item from your backpack while holding a weapon putting the weapon into the backpack rather than into a free holster (STARC-152873)
+- Potential Fix: Mission keycards becoming suspended in midair and losing their interaction when equipped through the inner thought wheel
+- Potential Fix: Ladders losing collision after being climbed once
+- Potential Fix: Some undersuits appearing without their proper colors
+- Potential Fix: The player's neck clipping through a variety of undersuits and showing as bare skin or a generic material
+- Potential Fix: The Anvil Ballista Snowblind livery having no texture in the vehicle livery manager or when applied
+Crash Fixes
+- Potential Fix: Server crash when a vehicle's zone host was destroyed mid-update
+- Potential Fix: Server crash when a detached entity's previous parent had never finished initializing

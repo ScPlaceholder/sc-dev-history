@@ -1,0 +1,74 @@
+Alpha Patch 5.0 has been released and is now available to test on the PTU environment! Patch should now show: VERSION 5.0.0-PTU.13392454
+- Audience: All Backers
+- Server Info: PTU Channel - US Only
+- Long Term Persistence: Enabled
+Testing/Feedback Focus
+In tonight's build we have reputation multipliers set to 2x while claim timers are set to 4x faster.
+- Stability, Bugfixes, LTP between PTU releases
+- Nyx 1 & Genesis (Planet Tech V5)
+- Starchitect Points of Interest
+- Mission Boards and Local Missions
+- Intraplanetary Server Meshing
+- Time To Kill (TTK) Vehicle Balance
+- Missile Lock Interface Update
+- VOIP Reliability Improvements
+- Anvil Auxilia
+- Greycat MFC
+Note: Top 50% of PTU players by play time so far in 5.0 PTU will have access to the Auxilia and the MFC
+This update includes potential fixes for the issues listed below. If you continue to encounter any of these issues, please submit or contribute to a report on the Issue Council.
+## Feature Updates
+New Vehicle: Anvil Auxilia
+The Anvil Auxilia ground vehicle is available in this build. Access is limited to the top 50 percent of players by time spent on 5.0 PTU builds, who will keep it for the remainder of the PTU cycle. If you qualify, it will appear in your vehicle list.
+Water Simulation
+Water now reacts to things moving through it, with waves and foam spreading out from the point of contact. The game runs a limited number of simulation areas at once and hands them out to whatever is touching water nearby. This build changes how those areas are chosen and how long they last, and adds wheel contact for ground vehicles.
+- Simulation areas are now prioritized by how close they are and whether they are on screen, so nearby and visible water gets the detail.
+- Area size is now picked with a minimum speed in mind, so a vehicle slowing down keeps its larger area instead of dropping to a smaller one, and several objects of different sizes can share the same area.
+- Wave decay now runs once per simulation step, so waves fade on a consistent timer rather than at an inconsistent rate.
+- Ground vehicle wheels now throw up foam when driving through water, and wheel contact no longer runs a frame ahead of the vehicle itself.
+- Foam lines no longer appear along the edges of simulated water where it meets the open ocean.
+Deleting Bricked Items
+Previously, items that become bricked could not be removed from inventory, so they sat there taking up space. This was most noticeable with vehicle modules, which are large enough that a handful of bricked ones could push a location inventory over its capacity. A delete option has been added for them.
+- Bricked items can now be deleted from the personal inventory item menu.
+- Bricked items can also be deleted from the freight elevator kiosk, in the Warehouse view and inside any container opened from it, with multi-select supported.
+- A bricked container can only be deleted once it is empty.
+Arena Commander
+Players who choose the Custom loadout now spawn with a medpen, grenade and radar by default. Previously Custom skipped the preset entirely and left those slots empty, so players dropped into FPS with none of them. Anything the player picks themselves still takes priority.
+- Gaining an extra life in Swarm modes now shows an on-screen notification, matching the messaging used for first blood and respawn prompts.
+Contracts
+- Refuelling contracts no longer require a small amount of hydrogen to be transferred before quantum fuel can be transferred. Ships now state which fuel type they are asking for.
+- Fixed the wrong hostile faction spawning at the location on an under-threat courier contract.
+- Mercenary Guild reputation no longer appears to stall at Veteran Contractor. The two ranks above it were not reachable and have been removed from the ladder.
+- Fixed the regeneration pod doors at ASD Delving failing to open, which left the Manic Scientist stuck inside and eventually stopped any more from spawning.
+- AI at Siege of Orison no longer abandon their defend areas and chase the player indefinitely on sight.
+- Enemy AI now resume combat after you quantum travel away from an encounter and return. Previously they would only fight back if attacked again.
+- Potential Fix: Contract cargo not appearing at the location on Red Wind courier and delivery contracts.
+Genesis and Nyx I
+- Automated turrets at hostile outposts can no longer shoot players through hills and mountains. Projectiles fired from inside a location now request the terrain along their path, so bolts stop at the terrain rather than passing through it.
+- AI can now move through building interiors that previously had no walkable area generated, an issue that affected whole groups of tiles at a time.
+- Terrain no longer clips up through agriculture tiles.
+- The large cactus variant in the desert regions now stays visible to the same distance as the assets around it, removing the flicker as you move past.
+- Vegetation dissolves out as it thins with distance rather than popping away.
+- Planet terrain shadows now hold steady as the camera moves instead of swimming and shifting, and shadow generation has been optimized. One side effect is that shadow edges are slightly lighter on smooth, rounded terrain.
+- Corrected a prop in the medical building that was glowing incorrectly, along with misplaced collision on the same asset.
+- Paint and distant detail corrections across communications, logistics, storage and compound tiles, including clipping cover on one compound tile and incorrectly scaled glass on kitchen cabinets.
+- Continued lighting and distant detail passes across building interiors.
+- AI at some locations no longer wear sealed masks in breathable atmosphere.
+- Restored a missing hat and part of the hair on some civilian logistics AI.
+Audio
+- Reduced heavy echo across locations. AI outside a building no longer sound as though they are inside one.
+- Recco Battaglia's dialogue was playing almost entirely as reverb, leaving her quiet and hard to understand. Her audio routing has been corrected.
+- Large interiors now use bespoke reverb in place of a generic setting.
+- Polish pass on combat music transitions.
+## Bug Fixes and Technical
+- The MISC Hull A no longer spawns with its cargo spindles partly retracted after being stored with them extended, which previously left them stuck and unable to be extended or retracted by any means. (STARC-105357)
+- Quantum travel to a point of interest no longer halts shortly after spooling completes. (STARC-223215)
+- Quantum travel markers for Rest and Relax stops and Jump Point stations are now visible in NAV mode without having to set a route to them on the Starmap first.
+- Ships now detect cargo placed on grids attached to vehicle transport lifts. Previously that cargo did not register with the ship at all.
+- Hydrogen fuel purchases now complete at Admin Center commodity kiosks.
+- Corrected the acceleration values on the Origin M50.
+- Ground vehicle aiming pips now appear at longer range, raising the maximum assignment distance to roughly 2100m.
+- Buildings in landing zones no longer flicker when viewed from above, most noticeable at Lorville.
+- Corrected a data error where some crafting blueprints carried duplicate item associations.
+Crash Fixes
+- Fixed a crash reported against the quit path. On machines running certain endpoint security software, a hook on the shutdown call could fault while the game was closing and be reported as a game crash.
+- Fixed a server crash in entity replication when orphaned entities were rejected.
