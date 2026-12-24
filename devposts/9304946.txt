@@ -1,0 +1,73 @@
+Alpha Patch 5.0 has been released and is now available to test on the PTU environment! Patch should now show: VERSION 5.0.0-PTU.13429580
+- Audience: All Backers
+- Server Info: PTU Channel - US Only
+- Long Term Persistence: Enabled
+Testing/Feedback Focus
+In tonight's build we have reputation multipliers set to 2x while claim timers are set to 4x faster.
+- Stability, Bugfixes, LTP between PTU releases
+- Nyx 1 & Genesis (Planet Tech V5)
+- Starchitect Points of Interest
+- Mission Boards and Local Missions
+- Intraplanetary Server Meshing
+- Time To Kill (TTK) Vehicle Balance
+- Missile Lock Interface Update
+- VOIP Reliability Improvements
+- Anvil Auxilia
+- Greycat MFC
+- MISC Raptor Vehicle (Those who has the referral rank will get to spawn it)
+- New Mission: Tools stolen from Teach's with Pelican Vehicle Reward - Mission is found in the Hockrow faction board (rep requirements have been reenabled: Hockrow - Level 4, Transport Guild - Level 5, Mercenary Guild - Level 5)
+Note: Top 50% of PTU players by play time so far in 5.0 PTU will have access to the Auxilia and the MFC
+This update includes potential fixes for the issues listed below. If you continue to encounter any of these issues, please submit or contribute to a report on the Issue Council.
+## Feature Updates
+Water Interaction
+Controls for how ships, thrusters and wheels disturb water have been opened up to data, so each interaction can be tuned rather than sharing one behavior.
+- Ship wakes now have their own speed range, foam strength, foam falloff and hit depth, so a wake builds properly as the ship accelerates instead of snapping on.
+- Wake hits now slope from the ship's current position back to its previous one, removing the cutout that appeared behind fast ships.
+- Thruster and wheel foam now comes from the surface being hit rather than a fixed value, so shallow spray and heavy churn look different.
+- Thruster interactions now switch off above a set speed while the wake is active, so the two no longer fight each other.
+- Ocean foam and bubbles now blend between two copies of their texture at different offsets, breaking up the repeating pattern on large stretches of water without the foam pulsing as it cycles.
+Weather
+- Final pass on rain, snow and lightning for Nyx I, including a low frequency layer added to the thunder.
+Balance
+- The wind effect on players on foot has been reduced.
+- Overdose damage now ramps up more noticeably past 100% blood drug level. Players carrying Resurgea were not entering an overdose state at all.
+Contracts
+- The InterSec bounty introduction contract can no longer spawn a Polaris.
+- The Tracker Training Permit return area has been enlarged, so the return objective no longer appears while you are still fighting.
+- Corrected the item handed out for delivery on the Partake in a Prank contract.
+- Manic scientists can no longer spawn at the biomass puzzle on the seventh floor at ASD Delving, and a deadlock that stopped new scientists spawning at all has been fixed.
+- Teach's vehicle contract no longer awards money and reputation on completion.
+- Adjusted the mission tracker text so it no longer wraps badly.
+Genesis and Nyx I
+- Missile turrets now hold two missiles and restock, rather than stopping after eight shots.
+- Missile turrets now show on radar at a sensible distance instead of only appearing once you are nearly on top of them.
+- Added a heavier missile turret variant, now in place on the guild hall, with updated art beneath the launcher and two floating meshes removed from the interior.
+- Restored the missing room boundaries in the corridor at the top of the main compound building.
+- The mission board screen no longer stays active after another player walks away from it, and the idle screen now draws above the pop-up when you exit.
+- Added idle display screens to the terminals.
+- Glacosite and Feynmaline placement has been corrected again and will appear on the planet, and Sunset Berry has been restored after being removed last week. (STARC-226316)
+- The harvestable journal entry now states that Gatala Fungi are found in the forest.
+- Restored the missing "Delta" in the Liberated Stronghold Delta location name.
+- Lighting at Teach's ship shop has been improved so the delivery locker is easier to see, and a broken shadow nearby has been corrected.
+Vehicles
+- Firing missiles at a ship's cockpit no longer incapacitates the pilot sitting inside it. Explosion damage from a hit on a vehicle no longer passes through to its occupants, though a vehicle being destroyed still does. (STARC-224036)
+- Gravlev vehicles have had their collision damage disabled.
+- Fuel pods no longer float away when removed from a ship.
+- Several vehicles had collision and interaction points sitting at the vehicle origin rather than where they belong.
+- Personal storage on the ARGO MPUV can now be reached. The interaction was blocked by collision.
+- The Crusader Hercules A2 Starlifter bombing doors no longer close again at the end of their opening animation.
+- The Hornet Mk1 and Mk2 displays now use the dynamic range setting.
+Arena Commander
+- Engineering buffs now apply to Arena Commander vehicles.
+- New FPS weapons added to the Arena Commander inventory.
+Hangars and Locations
+- Party members entering your hangar at Levski are no longer impounded for it.
+## Bug Fixes and Technical
+- The Move All button in the personal inventory now highlights the first item.
+- Glow from entity effects now scales with the exposure boost used on atmospheric planets.
+Performance
+- Reduced the cost of planet terrain updates, terrain skirts, scattered asset rendering, distant terrain coloring and water shading.
+- Scattered assets on planets now pick their detail level correctly in shadow passes, which were previously handled separately from the main view.
+Crash Fixes
+- Fixed three server crashes: one when an actor was deleted while helping another player into or out of a seat or usable, one involving stale area links when an entity left all areas at once, and one in radar contact discovery.
+- Fixed a client crash during jump animations caused by an out of range duration value.

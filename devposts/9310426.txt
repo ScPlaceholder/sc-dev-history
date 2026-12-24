@@ -1,0 +1,59 @@
+Alpha Patch 5.0 has been released and is now available to test on the PTU environment! Patch should now show: VERSION 5.0.0-PTU.13459838
+- Audience: All Backers
+- Server Info: PTU Channel - US Only
+- Long Term Persistence: Enabled
+Testing/Feedback Focus
+In tonight's build we have reputation multipliers set to 2x while claim timers are set to 4x faster.
+- Stability, Bugfixes, LTP between PTU releases
+- Nyx 1 & Genesis (Planet Tech V5)
+- Starchitect Points of Interest
+- Mission Boards and Local Missions
+- Intraplanetary Server Meshing
+- Time To Kill (TTK) Vehicle Balance
+- Missile Lock Interface Update
+- VOIP Reliability Improvements
+- New Vehicle: Origin M60
+- New Vehicle: Anvil Auxilia
+- New Vehicle: Greycat MFC
+- New Vehicle: MISC Raptor Vehicle (Those who has the referral rank will get to spawn it)
+- New Mission & Vehicle: Tools stolen from Teach's with Pelican Vehicle Reward - Mission is found in the Hockrow faction board (rep requirements have been reenabled: Hockrow - Level 4, Transport Guild - Level 5, Mercenary Guild - Level 5)
+Note: Top 50% of PTU players by play time so far in 5.0 PTU will have access to the Auxilia and the MFC
+This update includes potential fixes for the issues listed below. If you continue to encounter any of these issues, please submit or contribute to a report on the Issue Council.
+## Feature Updates
+Vehicle Updates
+- Origin M60: boosted speed adjusted, and the ship is now correctly classified as a Combat Interceptor.
+- Origin M60: cleaned up rough and jagged edges on the paint linework along the lower hull, and corrected a yellow tint on the livery cut line.
+- Fixed the viewport window near the bridge of the RSI Galaxy appearing opaque as the detail level changed. (STARC-224967)
+- Cargo can now be placed on several ground vehicle cargo grids that were refusing it when their mounting points were locked.
+- The player stats panel no longer overlaps the medical gun's own screen, and the self-heal cards are back at their proper spacing.
+Contracts
+- Guild and notice board terminals now populate properly. Contracts were being matched against a list built from whichever shard loaded first, so players on any other shard found the boards nearly empty.
+- Fixed courier contracts that could hand out the same location as both the pickup and the drop-off.
+- The Rayari introduction contract now accepts any Nyx harvestable rather than one specific resource.
+- Moved a blueprint reward off a bounty contract that is not shipping and onto a very hard bounty that is.
+Mining Updates
+Substantial pass on mining rock coverage across Nyx I. Roughly 12% of the planet could never produce ship mining rocks, leaving large empty stretches. Ship ore can now appear anywhere boulders do, including limestone and saturated ground which previously had none. Mining rocks and harvestable plants are around now more common across the planet. Sadaryx now also appears along wet coastlines rather than only beside stagnant water.
+- Fracturing surface deposits no longer launches the broken pieces up into the sky.
+- Gemstones and other override breakables no longer inherit the surrounding terrain's material settings. (STARC-227094)
+Genesis and Nyx I
+- Tree and foliage detail transitions are much less noticeable. Vegetation now fades between detail levels and dissolves out as it reaches its cull distance, rather than snapping.
+- Distant ground cover now matches what you see up close more accurately, and tile seams in distant vegetation have been removed.
+- Restored the extended view distance on desert plants.
+- Visual pass across Nyx I flora: rebaked distant versions of several trees, adjusted grass and bark, consistent scaling on boulders, and smoother transitions between near and far colouring.
+- Quantum travel marker names no longer lag behind when aligning on Nyx I.
+- Console and storage rack screens inside Nyx I buildings now display proper artwork instead of a placeholder interface, with separate designs for logistics, medical and office rooms. They also now respond to the lighting in the room rather than glowing at the same brightness in the dark.
+Hangars and Locations
+- Vehicles retrieved from an ASOP lobby no longer spawn under the hangar pad. Vehicles on landing elevators are now repositioned if a stall leaves them away from where they should be. (STARC-225468)
+- The ASOP terminal interaction prompt at Levski now sits at the right height.
+- Cargo raised on a freight elevator platform no longer vanishes when the area unloads while leaving its space permanently blocked.
+- Unattended vehicles are no longer impounded while their owner is still on the server.
+- Crimestat is now applied for illegal actions committed around the Stanton moons.
+Water
+- Polish pass on ship wakes and landing dust, including toning down the dust kicked up by the Drake Cutlass.
+- Fixed water effects on the visor rendering at the wrong aspect ratio in third person.
+Performance
+- Fixed interaction delays on busy Nyx shards during login waves. The network thread was draining its incoming queue at a fixed rate tied to packet arrival rather than running at full speed, and a separate issue had large groups of objects repeatedly streaming in and out as landed ships jittered against a boundary.
+- Vegetation and terrain rendering optimization continues, including faster distant vegetation generation, fewer detail levels on plants that do not need them, reduced video memory use, and objects no longer being processed for detail selection when they are already at their lowest.
+Crash Fixes
+- Fixed a client fatal error where the audio request queue filled up and brought the game down.
+- Fixed a server crash when refunding a cargo order containing a container smaller than 1 SCU.
