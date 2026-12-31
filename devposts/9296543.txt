@@ -1,0 +1,78 @@
+Alpha Patch 5.0 has been released and is now available to test on the PTU environment! Patch should now show: VERSION 5.0.0-PTU.13405004
+- Audience: All Backers
+- Server Info: PTU Channel - US Only
+- Long Term Persistence: Enabled
+Testing/Feedback Focus
+In tonight's build we have reputation multipliers set to 2x while claim timers are set to 4x faster.
+- Stability, Bugfixes, LTP between PTU releases
+- Nyx 1 & Genesis (Planet Tech V5)
+- Starchitect Points of Interest
+- Mission Boards and Local Missions
+- Intraplanetary Server Meshing
+- Time To Kill (TTK) Vehicle Balance
+- Missile Lock Interface Update
+- VOIP Reliability Improvements
+- Anvil Auxilia
+- Greycat MFC
+- Special Referral Reward Vehicle (Those who has the referral rank will get to spawn it)
+- New Mission: Tools stolen from Teach's with a [Redacted] Reward - Mission is found in the Hockrow faction board (Rep requirement for this new redacted mission is disabled for this current PTU release)
+Note: Top 50% of PTU players by play time so far in 5.0 PTU will have access to the Auxilia and the MFC
+This update includes potential fixes for the issues listed below. If you continue to encounter any of these issues, please submit or contribute to a report on the Issue Council.
+## Feature Updates
+Balance
+- Countermeasure ammunition counts on the Aegis Idris P and Idris M have been rebalanced, and the Idris M has been fitted with a new countermeasure launcher.
+- FPS launcher damage increased
+- Ground vehicle aiming and handling pass continues, with the Anvil HM6 variants corrected after several of them shipped with their body set to a critical part at 1 HP, which made them far too easy to destroy.
+- Pistols can no longer be stored in the front weapon racks of the Anvil Ballista series.
+Mining
+- Glacosite and Feynmaline now appear on the Nyx I surface for ground vehicle mining. Both, along with Beryl and Aphorite, were being placed as rock fields and solid rock rather than as surface deposits.
+- Surface mineable nodes on Nyx I now have to be fractured before they can be extracted, rather than being immediately extractable.
+Contracts
+- The Bounty Hunters Guild was handing out blueprint rewards that did not belong to its missions. Those rewards have been removed.
+- Blueprint reward names no longer display as placeholder text, and the word "blueprint" has been removed from the reward name itself so it reads correctly.
+- Recover Cargo contracts now progress reliably after you arrive at the location. (STARC-207161)
+- Rayari contracts in Nyx now offer the Marok Pearl delivery rather than the Stanton intro delivery, which was appearing out of place.
+Genesis and Nyx I
+- Creatures, minables, and harvestables now spawn at their intended density across the planet surface
+- Watchtower ladders can now be climbed. Collision on the watchtower mesh was blocking the climb and leaving players stuck partway up.
+- Removed duplicated, overlapping ladders in the side building of the large compound tile.
+- Players can no longer get stuck in the props at campsite tiles.
+- Scrap piles are no longer treated as walkable ground by AI, so they stop trying to path over them.
+- Decals and windows in the large guild hall no longer hang in mid-air when the doors open.
+- Data storage terminal buttons are now disabled while an overlay is open, which stops the button triggering an endless audio loop.
+- Office chairs no longer clip into desks, floating decals outside the command building have been corrected, and paint has been applied to interior assets that were missing it.
+- Custom distant detail added for the turret base, and continued lighting optimisation and polish across the generic building interiors.
+- Explosion VFX polish pass on Starchitect turrets.
+- Walkable areas are now generated correctly on the lower deck at Levski, so AI can move around it.
+- A trespassing vehicle at a Levski hangar is now impounded and the player repositioned, as intended.
+- Large hangar departures no longer stick in the queue after the previous occupant leaves. (STARC-226706)
+- AI at cold weather locations now wear the right loadout for the conditions.
+- The irradiated storm at Pyro I now spawns over the facilities again.
+Water
+- Ship thrusters now disturb water correctly, with the disturbance matching the size of the thruster rather than being scaled from an unrelated shape.
+- Gravlev vehicles now displace water the way ships do when flown low over it.
+- Wake and thruster ground effects no longer cut out at low frame rates, where a fast vehicle covering enough ground between frames was being treated as having teleported.
+- Looking at water through a weapon optic no longer washes out dark or bright.
+- Added audio support for wading through water.
+Audio
+- Atmospheric flight, atmospheric entry and ground wash sound effects for ships continue to be rolled out, along with moving part audio for the Drake Clipper.
+- Vehicle fabricator doors now have audio when opening and closing.
+- Added missing physics sound effects for several carryable objects.
+- General mix and polish pass across planet tech and Nyx I audio.
+Performance
+- Reduced the cost of planet terrain rendering, vegetation shading and vegetation shadows, which should help most on planet surfaces with heavy ground cover.
+- Flying through cloud fields is cheaper, with a 10 to 30 percent gain on the most expensive path.
+- Nyx I loads faster, with redundant file reads skipped when placing locations.
+- Quantum travelling to Nyx I no longer stalls on physics work, which was costing a noticeable amount of time on arrival.
+- The launcher's shader cache generation now runs at lower priority and leaves two cores free, so it no longer makes the rest of your machine crawl while it works. Generation may take longer on machines with few cores.
+## Bug Fixes and Technical
+- Some players were unable to join the game, with the client quitting roughly a second after anti-cheat started and reporting error 30033. The anti-cheat library has been rolled back to its previous version while this is investigated. The identity verification added yesterday remains in place.
+- Filling Starfarer refuelling pods with hydrogen no longer locks ship services into a processing state and bricks your persistent hangar. (STARC-220456)
+- The Arena Commander frontend no longer becomes unresponsive after switching network type to offline and back to online.
+- Players no longer clip into the ARGO MPUV door while climbing into the pilot's seat.
+- Further ARGO MPUV module work: corrected mesh shading in the passenger module, added environment lighting and fog, toned down light glow intensities on the transport and cargo modules, and fixed interiors failing to render correctly through the module doorways.
+- Removed the deprecated MPUV flight blades from shops, and the MPUV-1T liveries and flight blades are now listed simply as MPUV.
+- Volumetric cloud ambient occlusion now bakes from actual cloud density, giving clouds stronger and more accurate self-shadowing.
+Crash Fixes
+- Fixed a client crash when opening the inventory from the quick access wheel for an item that no longer exists.
+- Fixed a server crash when a seat was detached from its vehicle and the vehicle landing system was released afterwards.

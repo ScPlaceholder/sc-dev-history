@@ -1,0 +1,61 @@
+Alpha Patch 5.0 has been released and is now available to test on the PTU environment! Patch should now show: VERSION 5.0.0-PTU.13359551
+- Audience: All Backers
+- Server Info: PTU Channel - US Only
+- Long Term Persistence: Enabled
+Testing/Feedback Focus
+Note: Due to an issue with the hangar elevators in Checkmate station and around Pyro in tonight's build, we suggest not spawning there.
+- Stability, Bugfixes, LTP between PTU releases
+- Genesis (Planet Tech V5)
+- Nyx 1
+- Starchitect Points of Interest
+- Mission Boards and Local Missions
+- Intraplanetary Server Meshing
+- Time To Kill (TTK) Vehicle Balance
+- Missile Lock Interface Update
+- VOIP Reliability Improvements
+## Feature Updates
+AI Balance
+Combatant AI accuracy is now set per experience tier, running from inexperienced through seasoned and veteran to special forces, with both hit chance and the time taken to bring fire onto a target scaling across the four. Per-archetype skill traits have been added alongside, so an enemy's weapon class shapes how it fights. Elite-named enemies now draw from the same tier profiles as standard ones rather than their own separate set, so difficulty reads from the tier rather than the name.
+- Grenades removed from light SMG, sniper and medium shotgun loadouts
+Starchitect Locations
+Signage replacement and tint work continues across the outposts, with lighting and shadow optimization through the logistics buildings and ladder lighting updated through all locations.
+- Freight elevators at landing pads can be scanned again, restoring their marker
+- Potential Fix: Players becoming stuck in props on the first floor of the command building
+- Potential Fix: Loot crates and other props clipping into one another, caused by prefabs rotating randomly on placement
+- Potential Fix: The freight elevator platform disappearing at distance
+- Potential Fix: Noticeable level of detail transitions on guild hall doors, watchtowers and greeble assets, with door animation adjusted to open fully
+- Potential Fix: Missing tints on consoles, ladders and item shelves across extraction, agriculture and communications tiles
+- Potential Fix: Clipping railings and cover pieces affected by the new vent model
+Contracts
+Reputation rewards have been rebalanced in line with the economy, including Attack on All Fronts, and blueprint rewards have been added to Cornerstone contracts.
+- Potential Fix: Guild reputation pages showing a rank labelled as placeholder text, with unused ranks above six removed
+- Potential Fix: The Rayari Collect Irradiated Valakkar Eggs contract not completing after delivery. Egg degradation time is now an hour, and the freight elevator shows an error if you try to submit degraded items
+- Potential Fix: The Battaglia Story 3 data drive being collectable twice from the same locker
+- Potential Fix: Contracts requiring the player to physically enter the location's action area before they would progress
+Mining
+Several polish passes have been done for harvestables found on Nyx I
+- Potential Fix: Mining nodes producing oversized chunks that exploded when the rock cracked and could be lost entirely. Nodes now disappear and spawn crystals directly
+- Potential Fix: Mining modules being impossible to equip to the Drake Golem's loadout, which also restores crafted mining heads (STARC-214392)
+- Potential Fix: Harvestables inside sectors and clusters not appearing on radar until you were almost on top of them
+Genesis and Nyx I
+Nyx I VFX, LOD, and performance polish pass
+- Reduced blockiness on distant vegetation
+- Shadow cost reduced across boulders and ground cover
+- Substantial reductions in texture memory used by planet scattering
+- Water explosion effects added
+Audio
+- Hostile tension music now plays when entering private property, which previously had no music state of its own
+- Underwater ambience added for the beach and swamp biomes
+- Ambience added to the Battaglia entrance area
+- Mission complete celebration sound added, timed to match the interface
+- Mission comms dialogue now ducks other audio
+## Bug Fixes and Technical
+- Potential Fix: Server crash in the room system
+- Potential Fix: Backpacks attaching floating away from the character's body, with bone attachment offsets now preserved when moving between zones (STARC-223648)
+- Potential Fix: Hair appearing oddly thin when first loading in, caused by the communications cap not being applied under helmets (STARC-225325)
+- Potential Fix: Mission keycards becoming suspended in midair and losing their interaction when equipped through the inner thought wheel. The equip option has been removed from keycards entirely
+- Lighting optimization across the Levski viewing room, security and elevator areas
+- Potential Fix: Collision, popping level of detail, star map floors and hangar proxies at Levski
+- Potential Fix: Radar positions for contacts outside the ship's own zone
+Crash Fixes
+- Potential Fix: Further GPU crash hardening across the planet texture bake, scatter buffers and shaders (STARC-223665)

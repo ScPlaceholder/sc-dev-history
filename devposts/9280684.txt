@@ -1,0 +1,52 @@
+Alpha Patch 5.0 has been released and is now available to test on the PTU environment! Patch should now show: VERSION 5.0.0-PTU.13350365
+- Audience: All Backers
+- Server Info: PTU Channel - US Only
+- Long Term Persistence: Enabled
+Testing/Feedback Focus
+50x Rep reward multiplier is currently active on PTU
+- Stability, Bugfixes, LTP between PTU releases
+- Genesis (Planet Tech V5)
+- Nyx 1
+- Starchitect Points of Interest
+- Mission Boards and Local Missions
+- Intraplanetary Server Meshing
+- Time To Kill (TTK) Vehicle Balance
+- Missile Lock Interface Update
+- VOIP Reliability Improvements
+## Feature Updates
+Starchitect Locations
+A large signage and branding pass has gone through the command buildings and guild halls, with new screens and frames added across the outposts. Creature setup on Nyx I is now defined per biome across grassland, forest, swamp and desert, with herd sizes adjusted.
+- Exclusion zones added to the scrap tiles
+- Ledges added to the holes in compound walls
+- Potential Fix: Fog volumes on loot containers producing a large glow
+- Potential Fix: Compound walls and logistics vents still using placeholder greybox models
+- Potential Fix: Misaligned lights on the logistics building caused by the new vent model
+- Potential Fix: Clipping railings, visible level of detail transitions on cover barriers, and cover barrier collision not matching the visuals
+- Potential Fix: Harvestables floating inside caves
+Mining
+- Potential Fix: Glacosite and Feynmaline ground vehicle mineables missing entirely from the Nyx I surface
+- Potential Fix: Mineable rocks having the wrong material type, so mining lasers produced no impact effects
+Weather
+A further pass across rain, snow, and lightning visuals on Nyx I, with new rain textures added.
+Audio
+- Terminal card printing sounds restored
+- Surveyance tower screen sounds restored
+- General overall Starchitect POI sound effects polish pass
+- Potential Fix: The tension music system reacting to entities that are neither characters nor vehicles
+## Bug Fixes and Technical
+- Potential Fix: Small rocks at Levski being tractorable and able to block the airlocks (STARC-184862)
+- Potential Fix: ARGO MPUV modules losing their exterior collision once attached
+- Potential Fix: Players respawning with no equipment when the spawn process raced the loadout flow (STARC-212188)
+- Potential Fix: The MISC Hull C appearing in your hangar with its spindles extended after collecting a refining order
+- Potential Fix: Small hauling contracts asking for a 32 SCU capable ship (STARC-166964)
+- Potential Fix: AI ships losing collision after switching to SCM gun mode while docked during refuelling
+- Potential Fix: Radar components being allocated more power than they need by default
+- Potential Fix: One-sided collision on the first airlock door during Vanduul Incursion contracts (STARC-223387)
+- Potential Fix: Live grenade warning markers being too small to notice, now doubled in size
+- Potential Fix: Items failing to attach to their ports and falling to the floor or floating, which are now parked on their container and attached once they can be
+- Potential Fix: Misaligned detachment arrows on the Starlifter bombs, with bomb inventory volume raised so they can no longer be placed on freight elevators
+- Potential Fix: The mission node counter in Siege of Orison not updating visually after respawn (STARC-217960)
+- Potential Fix: Progress bar contrast on mission board screens
+Crash Fixes
+- Potential Fix: Client and server crashes from cross-grid shadow creation
+- Potential Fix: Some client issues being incorrectly reported as out of memory errors

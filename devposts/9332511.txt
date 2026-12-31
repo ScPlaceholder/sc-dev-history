@@ -1,0 +1,4 @@
+Hi,
+The issues you highlighted are something we’re acutely aware of and they do not require ray traced shadows to resolve, just good old fashioned shadow maps and contact shadows should be doing the heavy lifting here. One of the issues the artists have faced is that the complex light setups have been hitting the limits of our shadow system, and so some lights are left with no shadows… but as you’ve shown, even in the background these can be quite noticeable. Since the play test we’ve made significant progress in these areas, and can push way more shadows than before by optimising the filtering/masking of shadows and also improving our static shadows for areas of the scene without movement.
+Thanks,
+Ali Brown

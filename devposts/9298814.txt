@@ -1,0 +1,82 @@
+Alpha Patch 5.0 has been released and is now available to test on the PTU environment! Patch should now show: VERSION 5.0.0-PTU.13416434
+- Audience: All Backers
+- Server Info: PTU Channel - US Only
+- Long Term Persistence: Enabled
+Testing/Feedback Focus
+In tonight's build we have reputation multipliers set to 2x while claim timers are set to 4x faster.
+- Stability, Bugfixes, LTP between PTU releases
+- Nyx 1 & Genesis (Planet Tech V5)
+- Starchitect Points of Interest
+- Mission Boards and Local Missions
+- Intraplanetary Server Meshing
+- Time To Kill (TTK) Vehicle Balance
+- Missile Lock Interface Update
+- VOIP Reliability Improvements
+- Anvil Auxilia
+- Greycat MFC
+- MISC Raptor Vehicle (Those who has the referral rank will get to spawn it)
+- New Mission: Tools stolen from Teach's with Pelican Vehicle Reward - Mission is found in the Hockrow faction board (rep requirements have been reenabled: Hockrow - Level 4, Transport Guild - Level 5, Mercenary Guild - Level 5)
+Note: Top 50% of PTU players by play time so far in 5.0 PTU will have access to the Auxilia and the MFC
+This update includes potential fixes for the issues listed below. If you continue to encounter any of these issues, please submit or contribute to a report on the Issue Council.
+## Feature Updates
+MISC Raptor and MISC Pelican
+- The driver's seat prompt now reads correctly rather than offering to enter a pilot seat.
+- Placeholder text has been replaced across the vehicles: the start and stop brush button, the personal inventory listing, the Raptor's base module name and description, and the Pelican's cargo module name and description.
+- All MFD screens are now present and working. Previously only the self status screen functioned.
+- The headlights button on the dashboard now works.
+- Stopping the brushes now retracts them into their housing, their sound stops with them, and they no longer stay running after the vehicle loses power or the brushes are shot off.
+- Wear and degradation now show on the rubbish pod, the sweepers and the storage locker.
+- The fuel port button no longer flips over after being pressed.
+- Rain now runs across the windshield.
+- Added exterior sound effects for the Raptor.
+- Corrected the wheel suspension positions, which were leaving the vehicle hovering off the ground.
+- Fixed the vehicle shutting down after sitting still for a few seconds.
+- Players can no longer get stuck in the driver's seat by moving during the exit animation.
+- Corrected flipped decals on the starboard side and removed a placeholder object behind the driver's seat.
+- The cargo bed and rubbish pod no longer change color when swapped between the two vehicles with a tractor beam.
+- The rear of the vehicle now appears in its preview model in the vehicle manager and Arena Commander.
+Ground Vehicle Handling
+- The tire model for ground vehicles has been updated to give more consistent grip with a lower peak, which should make vehicles more predictable at the limit and less prone to sudden breakaway.
+Water Foam
+- Foam on simulated water has been reworked to sit closer to how it looked before the simulation changes.
+- Impacts now reliably create foam, and foam from players matches foam from anything else entering the water.
+- Foam now has a hotspot at the centre of an impression that fades toward the edge of the object.
+- Foam spread no longer depends on wave movement, and its lifetime has been shortened so it does not outlast the water simulation around it.
+- Added variation to how foam spreads and fades.
+Contract Rewards
+- Contracts that can be partially completed now award reputation in proportion to how much of the contract was delivered, matching the way payment already worked.
+Balance
+- Ship missile and torpedo damage increased by approximately 145%.
+Contracts
+- The Rayari intro contract now asks for Gatala Fungus instead of Marok Pearls.
+- Fixed Eckhart high value target contracts failing to progress after the travel objective completed at one of the compound locations.
+- Pickup locations in Interstellar Transport Guild contracts no longer show raw text labels in the mobiGlas and on the HUD.
+- Contract objective areas can now be scaled, so travel and return objectives appear at a sensible range rather than only when you are nearly on top of them.
+- Contract cargo now appears at rooftop locations in New Babbage and Area18.
+- Blueprint reward pool names are now set up properly and no longer display as uninitialised.
+- Mission entities are now released correctly when a mission ends, in an edge case where they were being held after the fact.
+Genesis and Nyx I
+Destroying turrets at a Moraine location no longer turns friendly and neutral locations hostile toward you. Unlawful factions no longer hold legal rights, which was causing lawful turrets to read an attack on them as a crime.
+Turrets now track correctly at long range. Previously a turret would hold its target but only swing its aim toward you once you came within an inconsistent distance. Explosion effects pass on turrets.
+- AI now leave their spawn rooms reliably. Several would stay blocked inside while others in the same room left normally.
+- Players can no longer get wedged between the stools in habitation interiors.
+- Thin stumps and dead trees no longer block ground vehicles.
+- Ocean surfaces no longer oscillate in shallow water.
+- Swapped the chairs in one generic building to stop them clipping, corrected default paint on a logistics ladder and on guild hall roof pipes, restored missing geometry on guild hall foundations, and fixed a black chevron on habitation support legs.
+- Added custom distant detail for the turret base, and further lighting polish across the generic building interiors.
+- Updated the display screens inside buildings with new textures.
+- The Nyx I description and journal entries now list the correct minables and harvestables, and the guild hall anti-air turret now has a proper name.
+- Projected decals no longer lose their surface treatment on planet surfaces, which was visible around Area18.
+Hangars and Locations
+- Transit carriages are no longer destroyed when traveling across server boundaries. Players entering the elevator from an XL hangar could be dumped into the ASOP lobby mid-ride and then found themselves unable to leave the station at all. (STARC-226217)
+- The claim button no longer appears on ASOP after you have paid a fine, and an impounded ship is no longer shown as destroyed or claimable during the delay before it despawns.
+- The hangar alarm and elevator sound effects no longer cut out partway through a vehicle retrieval.
+- Fixed the bed exit animation at Grim HEX habitation, which was pushing players into the wall when they spawned in.
+Audio
+- Fourth large sound effects pass across Nyx I locations.
+- Updated the flight tension music.
+## Bug Fixes and Technical
+Resource markers now group together when they overlap on screen. Ground minables, mineable resources, gemstones, and harvestables each group with their own kind, so a dense patch reads as a single marker instead of a stack of overlapping icons. Anything within 15 meters of you stays as its own marker so you can still pick out individual nodes while working a site.
+- Further ARGO MPUV module work: adjusted collision, moved the module pivot to the lower attachment point and aligned the top of the module to match, and fixed the passenger chair.
+- Closed a visual gap on the Greycat MFC.
+- Restored clothing names and descriptions that had been removed while still in use.

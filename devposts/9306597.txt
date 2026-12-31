@@ -1,0 +1,72 @@
+Hey everyone,
+Alpha 5.0 brings our biggest VR update yet, featuring a new virtual theater, dedicated VR graphics settings, a new body IK (Inverse Kinematics) system, and more UI elements rendered in true 3D.
+## New Virtual Theater Mode: a virtual cinema experience
+- 7 environments: Black, Stars, Aurora, Day and Night, Underwater, Orbit, Storm (plus a few surprises),
+- Ambilight and floor reflections (Floor, Screen Glow),
+- 3D Image: Off/On/Strong. Close edges can smear a little,
+- Screen Size (Monitor to Giant Screen), Distance, Height, Curvature,
+- Screen Follows Me: Around Me or Wherever I Look (great lying down),
+- New keybind "Move Theater Mode Screen (Hold)": hold, look, release to place it. Unbound by default,
+- Monitor Image: show the theater or the flat game on your monitor,
+- Toggle in game: Left Alt + Numpad 5.
+## Separate VR and Desktop Graphics Settings
+- VR starts as a copy of your desktop settings, except mouse smoothing (off) and gamma/brightness/contrast (neutral). Theater Mode uses desktop settings,
+- "Copy Desktop Graphics Settings" (bottom of the Graphics tab) copies them again anytime,
+- Options VR controls (e.g. FOV, chromatic aberration) are greyed out in VR,
+- VR settings and HMD options are saved in StarCitizen\LIVE\user\client\0\Profiles\default\attributesVR.xml. Delete it to reset them.
+:warning: Different VR and desktop settings can cause longer transitions and reloading artifacts. On planets, terrain may vanish for a few frames.
+## Reworked LOD and Culling: VR can now match desktop detail via Object Detail
+- The culling and LOD selection for VR has been rewritten and matches Desktop detail now. This increases long distance detail for VR significantly depending on your setting.
+:warning: This change seriously increases CPU cost in relation to 4.10.3 when Object Detail is set to High or even higher. Object Detail set to Medium is roughly the same as it was in 4.10.3!
+I've seen around +25% CPU and +15% GPU cost in Orison with Very High relative to 4.10.3. Lower Object Detail under Graphics Setting to improve performance.
+## New Body IK
+Your body now follows your real head instead of staying fixed in place:
+- Leaning: your upper body, arms and weapon move with you when you lean, duck or peek, while your view stays 1:1 with your headset,
+- Stepping: if you move further than your body can lean (about 30 cm), your character walks after you. Your view doesn't shift while it catches up,
+- Bigger boundary: because your body now follows you, the head boundary has been increased from 0.5 m to 2 m, so you can move around much more freely before the screen fades. It still fades if you put your head through a wall or object,
+- Aiming: your body keeps following while you aim down sights, so the scope stays on your eye,
+- Head and flashlight: your character's head turns with yours, so the helmet flashlight finally points where you look. Other players can see you look around too.
+## More UI in 3D
+- Selection wheels: select by gaze, eye tracking (if enabled) or deliberate mouse movement. New options: Radial Menu Stays In Place, Radial Menu Scale,
+- Weapon customization cards, directly at the weapon,
+- Medgun, with IPD lowered while interacting (F) so it's finally usable,
+- Salvage repair UI,
+- Character customizer now works fully in VR.
+## Visuals: now working in VR
+- Lens flares (e.g. blinking station and spaceport lights),
+- Visor frost and raindrops,
+- Screen space shadows (adjustable in graphics settings).
+## Comfort and Zoom
+- Head bobbing, camera shake and HUD shake disabled,
+- mobiGlas no longer gets blurry,
+- Depth of Field is now a strength slider (default 0.25, much weaker than desktop),
+- Separate scope and ship zoom sliders, which no longer affect F zoom,
+- Scopes move your view back slightly to show more of the image,
+- You look up by default in medbeds, so the screen is easier to use.
+## Bug Fixes
+- HMD actions (recenter, Theater Mode, VR toggle) being suppressed,
+- Button presses sometimes not registering,
+- Tiny Missile Lock UI,
+- Dynamic fire not rendering after using VR,
+- Camera ending up in the floor when leaving a seat,
+- Ship loadout terminal not opening properly,
+- No head tracking while trying on clothes,
+- View staying locked when switching to VR at a kiosk,
+- View tilting when turning your head on windy planets,
+- Ship precision targeting zooming third person,
+- EVA markers showing while scoped,
+- Color banding in scopes,
+- Crash on comms calls in certain ships,
+- Crashes with some OpenXR runtimes,
+- Less duplicate work when switching VR/desktop/Theater Mode.
+Custom Cvars: update your user.cfg
+g_headtracking_hmd_ is now g_vr_ (some removed)
+g_headtracking_hmd_fpsHeadBoundaryDistance → g_vr_headBoundaryDistance
+r_StereoZoomGameplayStrength → r_StereoZoomScopeStrength + r_StereoZoomShipStrength
+## What's Coming Next
+With Alpha 5.0, the entire UI has been ported to 3D, and the major VR issues on our list have been resolved. With that groundwork now complete, we can focus on what comes next.
+Foveated rendering didn't make it in this year, as it requires a substantial rework of the renderer. However, it remains high on our priority list.
+That's it from us for this year. Enjoy the holidays and give your hands some rest, you'll need them next year. See you in 2027 for more VR updates!
+Please post feedback and issues here, I'll be reading everything!
+See you in the 'verse. 🫡
+Silvan-CIG

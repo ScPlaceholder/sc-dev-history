@@ -1,0 +1,54 @@
+Alpha Patch 5.0 has been released and is now available to test on the PTU environment! Patch should now show: VERSION 5.0.0-PTU.13441759
+- Audience: All Backers
+- Server Info: PTU Channel - US Only
+- Long Term Persistence: Enabled
+Testing/Feedback Focus
+In tonight's build we have reputation multipliers set to 2x while claim timers are set to 4x faster.
+- Stability, Bugfixes, LTP between PTU releases
+- Nyx 1 & Genesis (Planet Tech V5)
+- Starchitect Points of Interest
+- Mission Boards and Local Missions
+- Intraplanetary Server Meshing
+- Time To Kill (TTK) Vehicle Balance
+- Missile Lock Interface Update
+- VOIP Reliability Improvements
+- Anvil Auxilia
+- Greycat MFC
+- MISC Raptor Vehicle (Those who has the referral rank will get to spawn it)
+- New Mission: Tools stolen from Teach's with Pelican Vehicle Reward - Mission is found in the Hockrow faction board (rep requirements have been reenabled: Hockrow - Level 4, Transport Guild - Level 5, Mercenary Guild - Level 5)
+Note: Top 50% of PTU players by play time so far in 5.0 PTU will have access to the Auxilia and the MFC
+This update includes potential fixes for the issues listed below. If you continue to encounter any of these issues, please submit or contribute to a report on the Issue Council.
+## Feature Updates
+Balance
+- Very Easy Bounty Hunters Guild contracts are now offered to new players. The reputation threshold was set too high for the contracts intended as the entry point, and bounty ships have been rebalanced to match their difficulty rating.
+Flight
+- Reduced the excessive turbulence felt when flying in the atmosphere at Orison. (STARC-226606)
+Transit
+- Transit gateway doors no longer get stuck closed, which left players unable to board a carriage at all. (STARC-209394)
+Contracts
+- Delivery points now stay hidden unless they belong to a contract you are on, and tractor beam handling now follows the same rules as picking the item up by hand.
+- Thermal condensers are now present in the Onyx facility engineering wing at ASD Delving.
+Mining and Refining
+- Refining Torite no longer fails with "Something went wrong: Error code 18". The refined crate was missing its contents listing, so it appeared in the kiosk as a greyed entry that could not be quoted.
+- Child rocks created by fracturing a deposit can now be fractured again into smaller pieces. Previously they could not be broken down or extracted.
+Genesis and Nyx I
+- Drawn cliff faces now line up with the collision underneath them, so the rock you see matches the rock you walk on and shoot at. Worst case mismatch is now under a quarter of a meter, down from a visible offset.
+- Replaced placeholder textures on the scrap tiles and swapped several console props over to their final models.
+- The guild hall area map no longer flickers in and out as you walk around it.
+- Higher detail retention on canopy trees, adjusted brightness on the populus, rebaked distant versions of several tree types, and a shorter fade distance for small ground plants that are too small to make out at range.
+- Unattended ships impounded at Nyx I settlements are now stored at People's Service Station Delta. Previously they were stored at whichever settlement you left them at, and settlements without a hangar or terminal left no way to collect them except an insurance claim.
+Vehicles
+- Fixed the blank, uninteractable screens on the Aegis Sabre Peregrine.
+- Fixed large black artifacts blocking the view on the shields screen. Screens could push their brightness past the maximum and drive the output color negative, which the bloom pass turned into visual corruption.
+- Destroyed life support filters can now be repaired and replaced. (STARC-226673)
+- Replaced a placeholder name shown for docking collars in the insure loadout screen.
+- Crates can now be placed under the first slot on the ARGO MPUV cargo grid while the vehicle is landed.
+Audio
+- Rain no longer keeps playing around you after you die and respawn. (STARC-190608)
+Performance
+- Reduced the work done by the freight elevator screen, which was rebuilding its item list constantly and loading from much further away than it needed to.
+- Object draw distance now takes terrain height into account, and detail levels drop sooner on lower spec settings.
+- Reduced the cost of terrain and vegetation texture generation, and terrain is now prepared directly from the location you are in rather than through a slower lookup across the whole planet, which was expensive at locations full of objects.
+Crash Fixes
+- Fixed a client crash caused by vegetation materials that had two conflicting distant rendering modes set at once.
+- Server memory handling around interior volumes has been improved, addressing a leak that could take a server down.
